@@ -6,6 +6,8 @@ What can players learn from a game's rating or the age printed on its box? We st
 
 ## Team Members and Responsibilities
 
+[View the detailed task breakdown in Google Sheets](https://docs.google.com/spreadsheets/d/1w_OmG6KUxXcQg4TtlzkS50zUYl7MBzcB7QhXGNPCNZQ/edit?usp=sharing)
+
 | Student ID | Name | Scope | Responsibilities |
 | --- | --- | --- | --- |
 | 23127360 | Lê Thanh Hải | Q1, Q2 | Compared ratings and complexity across decades and studied changes in solo play. |
