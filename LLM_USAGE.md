@@ -1,10 +1,26 @@
 # LLM Usage Documentation
 
-Record each significant use of LLM tools (e.g., ChatGPT, Claude, Gemini, Copilot) during the project.
-
 ## Usage Log
 
-| Tool / Model | Question Asked | How it is used or changed |
-| --- | --- | --- |
-| Gemini 4 Neon | According to the project description, generate the project structure with all the necessary folders and files. | It quickly generate the project structure according to the submission format, then we start to build the project from there |
-
+| Name         | Tool / Model                 | What You Asked                                       | How You Used or Changed the Answer                                                     |
+| ------------ | ---------------------------- | ---------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Ngô Quang Thắng | Gemini 4 Neon             | According to the project description, generate the project structure with all the necessary folders and files. | It quickly generate the project structure according to the submission format, then we start to build the project from there.
+| Lê Thanh Hải | Codex                        | How do Pearson and Spearman differ?                  | I compared Pearson's linear correlation with Spearman's rank correlation.              |
+| Lê Thanh Hải | Codex                        | Does Spearman require a linear relationship?         | I learned why ranks can capture a curved but monotonic trend.                          |
+| Lê Thanh Hải | Codex                        | Does a higher correlation mean a steeper slope?      | A correlation of 0.56 does not mean a gain of 0.56 rating points per complexity point. |
+| Lê Thanh Hải | Codex                        | How do I use this function and its parameters?       | When I forgot the syntax, I checked examples for Python, NumPy and Matplotlib.         |
+| Lê Thanh Hải | Codex                        | Do my Q1 filters match my explanation?               | The review helped me separate year selection from score validation.                    |
+| Lê Thanh Hải | Codex                        | Does my code count repeated names or duplicate rows? | I learned why `duplicated()` skips the first occurrence by default.                    |
+| Lê Thanh Hải | Codex                        | How can I check whether the Q1 trend holds?          | I compared checks by game domain and minimum rating count.                             |
+| Lê Thanh Hải | Codex                        | Which Q2 topics fit the patterns in the data?        | I chose to study how solo play changed over time.                                      |
+| Lê Thanh Hải | Codex                        | What was unclear in Q2 under the rubric?             | The review highlighted which denominators the percentages use.                         |
+| Lê Thanh Hải | Claude (web) and Antigravity | Can you reformat my slides?                          | I used both tools to make the formatting consistent across my slides.                  |
+| Lê Thanh Hải | Antigravity                  | Can you find and fix spelling errors?                | I reviewed the flagged spelling errors and corrected them.                             |
+| Ngô Quang Thắng | Gemini 4 Neon             | Verify if my question matches the project description, if I don't meet all the requirement what criteria should I look into and integrate into my question | The LLM responds and verify that my question meets the requirement, then it suggest how I can alter the question to get more requirements according to project description.
+| Ngô Quang Thắng | Gemini 4 Neon             | According to these data, can you plot for me the graph/heatmap/scatter plot? | The LLM generate the code for the plots, and I alter the title, naming or the axis to make it more intuitive to understand.
+| Ngô Quang Thắng | Gemini 4 Neon             | Explain to me what is pearson and spearman and how to use them to justify my hypotheses? Give me examples. | The LLM generate the detailed explanation along with the examples for Pearson and Spearman Correllation, then I continue the chat with the LLM to better understand the concept, then implement them to the project.
+| Ngô Quang Thắng | Gemini 4 Neon             | From my project, create for me a detailed slides for 15 minute presentation. Make sure you include all the important requirements in the project description, and the figures in all notebooks. Export to editable .pptx file| The LLM return the .pptx file, then we edit the slide according to our need for submission.
+| Ngô Quang Thắng | Gemini 4 Neon             | How do I investigate the domains and mechanics cofounders and find out how they affect the correllation of the min age, difficulty, and rating features? What approach should I use? | The LLM returns a suggestion on how to examine the two cofounders, along theow to approach using Mann–Whitney U tthen I continue the chat with the LLM to better understand the concept, then implement them to the project.
+| Ngô Quang Thắng | Gemini 4 Neon             | What is Mann–Whitney U test? Can you explain and give me examples and how it is used in this case? | The LLM generates the explanation for the question along with instruction on how to apply it to the project, I use the answer and implement it into the code.
+| Ngô Quang Thắng | Gemini 4 Neon             | What models can I use for this questions? And why? | The LLM returns a suggestion of the models to use for question 4, along with the explanations for why, which I use and ask it how to implement into the project.
+| Ngô Quang Thắng | Gemini 4 Neon             | Rewrite my analysis so that it sounds good, check for grammar mistakes, format it nicely and readable | The LLM processes the analysis and format so that proper keywords are highlighted, and the wordings sound better.
