@@ -6,10 +6,13 @@ What can players learn from a game's rating or the age printed on its box? We st
 
 ## Team Members and Responsibilities
 
-| Student ID | Name | Questions | Responsibilities | EDA in [Notebook 01](notebooks/01_collection_exploration.ipynb) |
-| --- | --- | --- | --- | --- |
-| 23127360 | Lê Thanh Hải | Q1, Q2 | Compared ratings and complexity by decade and studied changes in solo play. Prepared the Q1 and Q2 slides, wrote his [LLM usage entry](LLM_USAGE.md) and merged his changes into `main`. | Used pair programming with Thắng to explore the data. They chose the four research questions together. |
-| 23127473 | Ngô Quang Thắng | Q3, Q4 | Set up the project, collected and cleaned the data, examined age labels and trained and evaluated prediction models. Prepared the Q3 and Q4 slides, wrote his [LLM usage entry](LLM_USAGE.md) and merged his changes into `main`. | Paired with Hải and committed their joint work. Git therefore lists only Thắng as the author of the EDA commits. |
+| Student ID | Name | Scope | Responsibilities |
+| --- | --- | --- | --- |
+| 23127360 | Lê Thanh Hải | Q1, Q2 | Compared ratings and complexity across decades and studied changes in solo play. |
+| 23127473 | Ngô Quang Thắng | Q3, Q4 | Set up the project, collected and cleaned the data, examined age labels, and trained and evaluated the prediction models. |
+| 23127360, 23127473 | Lê Thanh Hải and Ngô Quang Thắng (pair programming) | [EDA](notebooks/01_collection_exploration.ipynb) | We explored the data together and chose our four research questions. Thắng committed our joint work. |
+
+We prepared the slides together and merged our changes into `main`. We each documented our own [LLM use](LLM_USAGE.md).
 
 ## Dataset
 
