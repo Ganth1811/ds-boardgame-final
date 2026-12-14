@@ -4,11 +4,7 @@ Record each significant use of LLM tools (e.g., ChatGPT, Claude, Gemini, Copilot
 
 ## Usage Log
 
-| Date | Tool / Model | Related File / Section | What You Asked | How You Used or Changed the Answer |
-| --- | --- | --- | --- | --- |
-| YYYY-MM-DD | ... | ... | ... | ... |
+| Tool / Model | Question Asked | How it is used or changed |
+| --- | --- | --- |
+| Gemini 4 Neon | According to the project description, generate the project structure with all the necessary folders and files. | It quickly generate the project structure according to the submission format, then we start to build the project from there |
 
-## Academic Integrity Check
-
-- LLM tools were used only as a learning/debugging aid; analysis, answers, and reflections were written and verified by the authors.
-- Every line of code and explanation in this submission is understood and can be explained by the team members.
